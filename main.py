@@ -2,11 +2,14 @@ import pygame
 
 pygame.init()
 
-RESOLUTION = (1024,768)  # Breite, Hoehe in Pixel
+#Fenster
+
+RESOLUTION =  WIDTH, HEIGHT =(1024,768)  # Breite, Hoehe in Pixel
 screen = pygame.display.set_mode(RESOLUTION)   
 
 # Player
-player = pygame.Rect(0, 0, 100, 100)
+player = pygame.Rect(462, 309, 50, 50)
+
 
 # Game loop
 
